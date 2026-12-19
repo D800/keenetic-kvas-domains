@@ -1181,6 +1181,7 @@ steamcommunity.com
 steamgames.com
 steampowered.com
 steamstat.info
+steamstatic.com
 steamusercontent.com
 strana.news
 strana.today
